@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quản lý công việc theo tuần</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- 🌟 Tiêu đề trên cùng -->
+  <header class="main-header">
+    <h1>ỨNG DỤNG QUẢN LÝ CÔNG VIỆC THEO TUẦN</h1>
+  </header>
+
+  <!-- 🌿 Nội dung chính -->
+  <div class="wrapper">
+    <div class="main-container">
+
+      <!-- Cột bên trái: chọn tuần + thêm công việc -->
+      <div class="sidebar">
+        <h2>Chọn tuần</h2>
+        <input type="date" id="weekDate">
+        <button onclick="renderWeekTasks()">Xem tuần</button>
+
+        <hr>
+
+        <h2>Thêm công việc</h2>
+        <input type="date" id="taskDate">
+        <input type="text" id="taskName" placeholder="Tên công việc">
+        <button onclick="addTask()">Thêm công việc</button>
+      </div>
+
+      <!-- Cột bên phải: hiển thị công việc theo ngày -->
+      <div class="task-panel">
+        <div id="weekTasks" class="week-tasks"></div>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

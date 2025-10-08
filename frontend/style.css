@@ -1,0 +1,166 @@
+/* 🌟 Tiêu đề chính */
+.main-header {
+  width: 100%;
+  background: linear-gradient(90deg, #1976d2, #42a5f5);
+  color: white;
+  text-align: center;
+  padding: 25px 0;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.main-header h1 {
+  font-size: 28px;
+  font-weight: 700;
+  margin: 0;
+  letter-spacing: 1px;
+}
+
+/* 🌿 Phần thân trang */
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: linear-gradient(135deg, #c9e4ff, #f2f7ff);
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  width: 100%;
+  flex: 1;
+  margin-top: 40px;
+}
+
+/* 🔹 Khung chính */
+.main-container {
+  display: flex;
+  justify-content: space-between;
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  width: 90%;
+  max-width: 1100px;
+  height: 75vh;
+  overflow: hidden;
+  gap: 20px;
+}
+
+/* 🔹 Sidebar bên trái */
+.sidebar {
+  flex: 1;
+  background-color: #f9fbfd;
+  padding: 20px;
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  box-shadow: inset 0 0 6px rgba(0,0,0,0.05);
+  overflow: hidden; /* ✅ Không hiện thanh cuộn */
+}
+
+.sidebar h2 {
+  color: #1976d2;
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.sidebar input,
+.sidebar button {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+  box-sizing: border-box; /* ✅ đảm bảo không tràn */
+}
+
+.sidebar button {
+  background-color: #1e88e5;
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.sidebar button:hover {
+  background-color: #1565c0;
+  transform: translateY(-2px);
+}
+
+.sidebar hr {
+  margin: 20px 0;
+  border: none;
+  border-top: 1px solid #ddd;
+}
+
+/* 🔹 Panel bên phải */
+.task-panel {
+  flex: 2;
+  background-color: #fefefe;
+  padding: 20px;
+  border-radius: 16px;
+  overflow-y: auto;
+  box-shadow: inset 0 0 6px rgba(0,0,0,0.05);
+}
+
+/* 🔹 Hiển thị công việc theo ngày */
+.week-tasks h3 {
+  margin-top: 10px;
+  color: #1976d2;
+  border-bottom: 2px solid #1976d2;
+  padding-bottom: 5px;
+}
+
+.task {
+  background: #f7faff;
+  padding: 12px 16px;
+  margin: 10px 0;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.task:hover {
+  transform: scale(1.02);
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.task.completed label {
+  text-decoration: line-through;
+  color: gray;
+}
+
+.delete-btn {
+  background: #ef5350;
+  color: white;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+.delete-btn:hover {
+  background: #d32f2f;
+}
+
+/* 🔹 Responsive */
+@media (max-width: 850px) {
+  .main-container {
+    flex-direction: column;
+    height: auto;
+  }
+  .sidebar, .task-panel {
+    width: 100%;
+    height: auto;
+  }
+}
